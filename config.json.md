@@ -1,0 +1,1 @@
+This page will be used to show how to write a config.json
